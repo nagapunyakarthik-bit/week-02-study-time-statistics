@@ -1,0 +1,59 @@
+INDEPENDENT STUDY-TIME STATISTICS EXPERIMENT
+Fictional changed dataset; paired by day.
+study_hours = [0.5, 1.25, 2.25, 2.75, 3.25, 3.75, 4.5, 5.5]
+quiz_marks = [38.0, 46.0, 53.0, 60.0, 67.0, 73.0, 84.0, 91.0]
+
+1. Study-hour statistics
+{
+  "count": 8,
+  "mean": 2.96875,
+  "median": 3.0,
+  "population_variance_ddof_0": 2.3818359375,
+  "sample_variance_ddof_1": 2.7220982142857144,
+  "population_standard_deviation_ddof_0": 1.5433197781082182,
+  "sample_standard_deviation_ddof_1": 1.6498782422608387
+}
+
+2. Quiz-mark statistics
+{
+  "count": 8,
+  "mean": 64.0,
+  "median": 63.5,
+  "population_variance_ddof_0": 294.5,
+  "sample_variance_ddof_1": 336.57142857142856,
+  "population_standard_deviation_ddof_0": 17.161002301730512,
+  "sample_standard_deviation_ddof_1": 18.345883150489882
+}
+
+3. Dot product
+A=[2, -1, 3], B=[4, 5, 2], A dot B=9.000000
+
+4. Paired-data relationship
+Sample covariance (ddof=1)=30.10714286
+Pearson correlation=0.99467001
+Interpretation: positive association in this small synthetic sample; correlation does not establish causation.
+
+5. Outlier experiment
+Original: mean=2.968750, median=3.000000, population_variance=2.381836
+Last study-hour value replaced with 25.0: mean=5.406250, median=3.000000, population_variance=56.311523
+Observation: the extreme value raises the mean and population variance; the median changes less.
+
+6. Constant-vector boundary test
+constant=[5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0], population_std=0.000000, correlation=None
+Correlation is undefined because the constant variable has zero standard deviation; z-scores are also undefined. The code checks before division.
+
+7. Gradient descent rate=0.001
+Initial loss=0.5000000000; loss after 1 update=0.4990111263; final loss=0.1872089064
+First-step calculation details={"initial_w": 0.0, "initial_b": 0.0, "initial_loss": 0.5000000000000001, "dw_at_initial_point": -0.9946700124073654, "db_at_initial_point": 5.551115123125783e-17, "w_after_first_update": 0.0009946700124073655, "b_after_first_update": -5.551115123125783e-20}
+Loss decreased overall=True
+
+7. Gradient descent rate=0.01
+Initial loss=0.5000000000; loss after 1 update=0.4901557841; final loss=0.0053371393
+First-step calculation details={"initial_w": 0.0, "initial_b": 0.0, "initial_loss": 0.5000000000000001, "dw_at_initial_point": -0.9946700124073654, "db_at_initial_point": 5.551115123125783e-17, "w_after_first_update": 0.009946700124073655, "b_after_first_update": -5.551115123125783e-19}
+Loss decreased overall=True
+
+7. Gradient descent rate=0.1
+Initial loss=0.5000000000; loss after 1 update=0.4060099988; final loss=0.0053157832
+First-step calculation details={"initial_w": 0.0, "initial_b": 0.0, "initial_loss": 0.5000000000000001, "dw_at_initial_point": -0.9946700124073654, "db_at_initial_point": 5.551115123125783e-17, "w_after_first_update": 0.09946700124073654, "b_after_first_update": -5.551115123125783e-18}
+Loss decreased overall=True
+

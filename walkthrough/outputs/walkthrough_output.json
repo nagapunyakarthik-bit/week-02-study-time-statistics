@@ -1,0 +1,29 @@
+{
+  "study_hours": [
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    5.0
+  ],
+  "quiz_marks": [
+    42,
+    48,
+    55,
+    62,
+    68,
+    74,
+    81,
+    88
+  ],
+  "study_hours_mean": 2.8125,
+  "study_hours_median": 2.75,
+  "study_hours_population_variance_ddof0": 1.55859375,
+  "study_hours_sample_variance_ddof1": 1.78125,
+  "dot_product_example": 32.0,
+  "sample_covariance": 21.303571428571427,
+  "pearson_correlation": 0.9949972141058697
+}
